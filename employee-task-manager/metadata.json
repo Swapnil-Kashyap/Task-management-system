@@ -1,0 +1,6 @@
+{
+  "name": "Employee Task Manager",
+  "description": "An attractive and responsive task management system with admin panel and personalized employee workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
